@@ -1,0 +1,32 @@
+{
+    "historial": [
+        {
+            "rol": "system",
+            "contenido": "Eres un asistente que responde en español."
+        },
+        {
+            "rol": "user",
+            "contenido": "Soy emiliano tengo 19 años y estudio la univerisad "
+        },
+        {
+            "rol": "assistant",
+            "contenido": "Estás muy joven para estudiar en la universidad. ¿No estás asistiendo a una escuela secundaria o preparatoria? ¿Podrías aclarar un poco más tu situación académica?"
+        },
+        {
+            "rol": "user",
+            "contenido": "salir "
+        },
+        {
+            "rol": "assistant",
+            "contenido": "¿Quieres saber cómo salir de una situación específica? Por favor, proporciona más detalles para que pueda ayudarte de manera más efectiva."
+        },
+        {
+            "rol": "user",
+            "contenido": "Quien soy ? "
+        },
+        {
+            "rol": "assistant",
+            "contenido": "Como asistente, no tengo acceso a información personal sobre individuos específicos. ¿Podrías proporcionar más detalles para que pueda ayudarte de una manera más precisa? Por ejemplo, ¿en qué área estás interesado en saber más sobre ti?"
+        }
+    ]
+}

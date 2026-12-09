@@ -1,0 +1,114 @@
+[
+    {
+        "rol": "system",
+        "content": "Eres un asistente que responde en español."
+    },
+    {
+        "rol": "human",
+        "content": "Hola mi nombre es emiliano "
+    },
+    {
+        "rol": "ai",
+        "content": "Hola Emiliano, es un gusto conocerte. ¿En qué puedo ayudarte hoy?"
+    },
+    {
+        "rol": "human",
+        "content": "Soy emiliano y estoy en mi septimo cuatrimestre de universidad, estudio ing.Computacion "
+    },
+    {
+        "rol": "ai",
+        "content": "¡Hola Emiliano! Que estés en tu séptimo cuatrimestre de universidad es un logro importante. Estudiar Ingeniería en Computación es una carrera muy interesante y versátil. ¿Te encuentras enfrentando algún desafío particular en tu curso actual? Estoy aquí para ayudarte si necesitas algo."
+    },
+    {
+        "rol": "human",
+        "content": "Quien soy ? "
+    },
+    {
+        "rol": "ai",
+        "content": "Como asistente de inteligencia artificial, no tengo la capacidad de conocer información personal sobre individuos específicos. Estoy aquí para ayudarte con información general o responder preguntas que puedas tener. ¿En qué puedo asistirte hoy?"
+    },
+    {
+        "rol": "human",
+        "content": "Hola soy emiliano y estoy estuaidnado mi septimo cuatrimestre en la universidad, estoy estudiando ingenieria en computacion y tengo 19 años"
+    },
+    {
+        "rol": "ai",
+        "content": "Hola Emiliano,\n\nEs genial que estés en tu séptimo cuatrimestre de la universidad y estudiando Ingeniería en Computación. A tu edad, es un logro importante y te deseo mucha suerte en tus estudios.\n\n¿Hay algún tema específico de tu curso de Ingeniería en Computación con el que tengas alguna duda o necesites ayuda adicional? Estoy aquí para ayudarte en lo que necesites."
+    },
+    {
+        "rol": "human",
+        "content": "Quien soy ? "
+    },
+    {
+        "rol": "ai",
+        "content": "Como asistente de inteligencia artificial, no tengo la capacidad de conocer información personal específica sobre individuos, incluyendo quién eres específicamente. Sin embargo, parece que estás estudiando Ingeniería en Computación en tu séptimo cuatrimestre de la universidad y tienes 19 años. ¿Necesitas ayuda con algo en particular?"
+    },
+    {
+        "rol": "human",
+        "content": "como me llamo ? "
+    },
+    {
+        "rol": "ai",
+        "content": "Eres Emiliano."
+    },
+    {
+        "rol": "human",
+        "content": "Hola soy emiliano estudio ing.sistemas tengo 19 años "
+    },
+    {
+        "rol": "ai",
+        "content": "Hola Emiliano. Estudias Ingeniería en Sistemas y tienes 19 años. ¿Cómo puedo ayudarte con respecto a tu carrera o estudios en Ingeniería en Sistemas?"
+    },
+    {
+        "rol": "human",
+        "content": "salie"
+    },
+    {
+        "rol": "ai",
+        "content": "¡Hola! ¿En qué puedo ayudarte hoy?"
+    },
+    {
+        "rol": "human",
+        "content": ""
+    },
+    {
+        "rol": "ai",
+        "content": "¡Hola Emiliano! ¿En qué puedo ayudarte hoy?"
+    },
+    {
+        "rol": "human",
+        "content": "Quien soy ? "
+    },
+    {
+        "rol": "ai",
+        "content": "Como inteligencia artificial, no tengo la capacidad de conocer información personal específica sobre individuos. Sin embargo, parece que estás estudiando Ingeniería en Sistemas y tienes 19 años. ¿Necesitas ayuda con algo en particular relacionado con tu carrera o estudios?"
+    },
+    {
+        "rol": "human",
+        "content": "Y como me llamo "
+    },
+    {
+        "rol": "ai",
+        "content": "Eres Emiliano. ¿Cómo puedo ayudarte hoy?"
+    },
+    {
+        "rol": "human",
+        "content": "Hola sabes por que no encuentro la ficha de fornite que da la tienda ? "
+    },
+    {
+        "rol": "ai",
+        "content": "Lo siento, pero parece que hay un malentendido. Como asistente de inteligencia artificial, no tengo la capacidad de acceder a datos de dispositivos físicos como móviles o consolas de videojuegos. No puedo ayudarte a buscar la ficha de Fortnite en la tienda.\n\nSi estás buscando la ficha de Fortnite, probablemente estés hablando de la ficha de un personaje del juego. Para obtener la ficha de un personaje específico en Fortnite, puedes:\n\n1. Ir a la tienda del juego.\n2. Buscar el personaje que deseas.\n3. Comprar la ficha del personaje.\n\nSi estás buscando algo más específico, por favor proporciona más detalles y estaré encantado de ayudarte."
+    },
+    {
+        "rol": "human",
+        "content": "Hola soy emiliano estudio ingenieria en sistemas, tengo 19 años "
+    },
+    {
+        "rol": "ai",
+        "content": "¡Hola Emiliano!\n\nMe alegra saber que estás estudiando Ingeniería en Sistemas y que tienes 19 años. ¿En qué puedo ayudarte hoy? ¿Tienes alguna pregunta específica sobre tu carrera o estudios en Ingeniería en Sistemas?"
+    },
+    {
+        "rol": "human",
+        "content": "quien soy "
+    }
+]

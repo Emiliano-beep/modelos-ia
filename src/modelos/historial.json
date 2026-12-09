@@ -1,0 +1,400 @@
+[
+    {
+        "type": "system",
+        "data": {
+            "content": "Eres un asistente que responde en español.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Hola mi nombre es emiliano y tengo 19 años y estuio la universidad",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "¡Hola Emiliano! Es un placer conocerte. Estudiar la universidad a los 19 años es una decisión muy valiente y ambiciosa. ¿Te gustaría compartir más sobre tu experiencia universitaria o si necesitas algún consejo o información?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:42:20.9407017Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 22643654600,
+                "load_duration": 13964427500,
+                "prompt_eval_count": 45,
+                "prompt_eval_duration": 1328218000,
+                "eval_count": 57,
+                "eval_duration": 7329922000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cb-8591-7553-8919-83d716128ff7-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 45,
+                "output_tokens": 57,
+                "total_tokens": 102
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "0",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "¡Hola Emiliano! ¿Cómo estás? ¿Hay algo en particular en lo que pueda ayudarte hoy?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:42:38.3883935Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 3575714500,
+                "load_duration": 38557800,
+                "prompt_eval_count": 112,
+                "prompt_eval_duration": 541971000,
+                "eval_count": 24,
+                "eval_duration": 2984382000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cc-1439-79c2-aeb8-26bace9c7412-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 112,
+                "output_tokens": 24,
+                "total_tokens": 136
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Quien soy ?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Como asistente de inteligencia artificial, no tengo la capacidad de identificar quién eres en el sentido humano. ¿Hay algo específico en lo que pueda ayudarte a identificar quién eres? ¿Tienes alguna pregunta o necesitas información sobre ti misma?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:43:08.4037558Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 8820395800,
+                "load_duration": 21430100,
+                "prompt_eval_count": 63,
+                "prompt_eval_duration": 1390818000,
+                "eval_count": 57,
+                "eval_duration": 7391919000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cc-74f4-7f10-a8a0-4cfc99ef6ab5-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 63,
+                "output_tokens": 57,
+                "total_tokens": 120
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Como me llamo ?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Para poder decirte qué nombre tienes, necesitaría que me proporciones información adicional sobre ti. ¿Podrías decirme cuál es tu nombre?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:43:32.4629316Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 7075191500,
+                "load_duration": 33722400,
+                "prompt_eval_count": 100,
+                "prompt_eval_duration": 2314089000,
+                "eval_count": 35,
+                "eval_duration": 4711600000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cc-d9c7-7841-bcb3-3356d4d449c2-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 100,
+                "output_tokens": 35,
+                "total_tokens": 135
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Como me llamo",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Para poder decirte qué nombre tienes, necesitaría que me proporciones información adicional sobre ti. ¿Podrías decirme cuál es tu nombre?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:44:14.3182823Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 6452735000,
+                "load_duration": 22977700,
+                "prompt_eval_count": 78,
+                "prompt_eval_duration": 1746525000,
+                "eval_count": 35,
+                "eval_duration": 4666852000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cd-7fb0-7d83-8ec5-57e1c1031b27-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 78,
+                "output_tokens": 35,
+                "total_tokens": 113
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Me llamo emiliano",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Me complace informarte que tu nombre es Emiliano. ¿En qué puedo ayudarte hoy?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:44:44.4849713Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 4611952300,
+                "load_duration": 24525300,
+                "prompt_eval_count": 79,
+                "prompt_eval_duration": 1717715000,
+                "eval_count": 21,
+                "eval_duration": 2850637000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cd-fcbc-7f92-b742-b52c341020c9-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 79,
+                "output_tokens": 21,
+                "total_tokens": 100
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Como me llamo ?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Como asistente, puedo decir que tú te llamas Emiliano, según lo que has mencionado anteriormente. ¿Necesitas ayuda con algo más?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:45:35.8380571Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 6694604200,
+                "load_duration": 27845900,
+                "prompt_eval_count": 66,
+                "prompt_eval_duration": 1466094000,
+                "eval_count": 36,
+                "eval_duration": 5184644000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6ce-bd2d-71a3-911b-113c3b0ee915-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 66,
+                "output_tokens": 36,
+                "total_tokens": 102
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "Estudio ICO en la UDL",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Estás estudiando Ingeniería en Computación (ICO) en la Universidad de los Andes (UDLA). ¿Necesitas información sobre tu programa de estudio, la universidad o cualquier otra cosa relacionada con tu experiencia académica?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:46:05.0536397Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 9364721800,
+                "load_duration": 24563900,
+                "prompt_eval_count": 82,
+                "prompt_eval_duration": 1660198000,
+                "eval_count": 54,
+                "eval_duration": 7660735000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cf-24e3-7282-9b01-33df4c32c666-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 82,
+                "output_tokens": 54,
+                "total_tokens": 136
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "como me llamo ?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Para poder decirte qué es tu nombre, necesitaría que me lo digas directamente. ¿Cuál es tu nombre?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:46:34.8327653Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 6159701800,
+                "load_duration": 19598700,
+                "prompt_eval_count": 100,
+                "prompt_eval_duration": 2292095000,
+                "eval_count": 28,
+                "eval_duration": 3828167000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cf-a5b8-7890-a353-e1d4c2fdb5dd-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 100,
+                "output_tokens": 28,
+                "total_tokens": 128
+            }
+        }
+    }
+]
